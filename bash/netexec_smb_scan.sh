@@ -433,12 +433,12 @@ while IFS=, read -r IP HOSTNAME SHARE PERMISSIONS; do
 				--spider "$SHARE"
 				--only-files
 				--content
-				--verbose
 				-M spider_plus
 				-o EXCLUDE_EXTS=${EXCLUDED_EXTENSIONS[@]}
 				EXCLUDE_FILTER=ADMIN$,IPC$
 				OUTPUT_FOLDER=${OUTPUT_DIR}
 			)
+			#--verbose
 		fi
 	fi
     # Add patterns only if the wordlist contains entries.
